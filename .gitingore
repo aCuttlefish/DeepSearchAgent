@@ -1,0 +1,13 @@
+# 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 环境变量（防止误传 API Key）
+.env
+
+# 编辑器配置
+.vscode/
